@@ -16,7 +16,7 @@ int main() {
         return 0;
     }
 
-    cout << "Enter interval a and b: ";
+    cout << "Enter intervval a and b: ";
     cin >> a >> b;
 
     cout << "Enter step h: ";
